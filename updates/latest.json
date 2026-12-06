@@ -1,5 +1,5 @@
 {
-  "version": "2.5.3",
-  "url": "https://raw.githubusercontent.com/ethanvanoost/Bedwarsa/main/updates/launcher-update-2.5.3.zip",
-  "notes": "Discord Rich Presence: Playing Bedwarsa Client"
+  "version": "2.5.4",
+  "url": "https://raw.githubusercontent.com/ethanvanoost/Bedwarsa/main/updates/launcher-update-2.5.4.zip",
+  "notes": "Fix: Max Framerate no longer resets to 60"
 }
