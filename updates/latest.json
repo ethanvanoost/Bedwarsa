@@ -1,5 +1,5 @@
 {
-  "version": "2.5.4",
-  "url": "https://raw.githubusercontent.com/ethanvanoost/Bedwarsa/main/updates/launcher-update-2.5.4.zip",
-  "notes": "Fix: Max Framerate no longer resets to 60"
+  "version": "2.6.0",
+  "url": "https://raw.githubusercontent.com/ethanvanoost/Bedwarsa/main/updates/launcher-update-2.6.0.zip",
+  "notes": "Schematic maker (.bwschem), .nbt support, ghost blocks without OP, Go Live on Discord"
 }
