@@ -1,5 +1,5 @@
 {
-  "version": "2.6.1",
-  "url": "https://raw.githubusercontent.com/ethanvanoost/Bedwarsa/main/updates/launcher-update-2.6.1.zip",
-  "notes": "Fix: .litematic files load (were empty), uncompressed and very large schematics work"
+  "version": "2.6.2",
+  "url": "https://raw.githubusercontent.com/ethanvanoost/Bedwarsa/main/updates/launcher-update-2.6.2.zip",
+  "notes": "Schematics paste at once on Bedwarsa, much faster on other servers"
 }
