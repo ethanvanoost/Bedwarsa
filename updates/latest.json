@@ -1,5 +1,5 @@
 {
-  "version": "2.6.0",
-  "url": "https://raw.githubusercontent.com/ethanvanoost/Bedwarsa/main/updates/launcher-update-2.6.0.zip",
-  "notes": "Schematic maker (.bwschem), .nbt support, ghost blocks without OP, Go Live on Discord"
+  "version": "2.6.1",
+  "url": "https://raw.githubusercontent.com/ethanvanoost/Bedwarsa/main/updates/launcher-update-2.6.1.zip",
+  "notes": "Fix: .litematic files load (were empty), uncompressed and very large schematics work"
 }
