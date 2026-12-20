@@ -1,5 +1,5 @@
 {
-  "version": "2.6.3",
-  "url": "https://raw.githubusercontent.com/ethanvanoost/Bedwarsa/main/updates/launcher-update-2.6.3.zip",
-  "notes": "Schematic paste is slower on servers (no more Too many packets), with a speed setting"
+  "version": "3.0.0",
+  "url": "https://raw.githubusercontent.com/ethanvanoost/Bedwarsa/main/updates/launcher-update-3.0.0.zip",
+  "notes": "Bedwarsa is now UltimateDonutSMP: new name, donut logo and pink look"
 }
