@@ -1,5 +1,5 @@
 {
-  "version": "3.3.0",
-  "url": "https://raw.githubusercontent.com/ethanvanoost/Bedwarsa/main/updates/launcher-update-3.3.0.zip",
-  "notes": "Client now works on Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1; the version list only shows these"
+  "version": "3.3.1",
+  "url": "https://raw.githubusercontent.com/ethanvanoost/Bedwarsa/main/updates/launcher-update-3.3.1.zip",
+  "notes": "Client 2.3.1: Low Fire, Small Totem Pop, Small Items, Low Shield; Discord status reconnects by itself"
 }
